@@ -1,0 +1,46 @@
+# Secrets / local config
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+*.local
+npm-debug.log*
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Docker volumes / local data
+pgdata/
+
+# TypeScript incremental build info
+*.tsbuildinfo
+
+# Credentials must never be committed
+ADMIN CREDS*
+*CREDS*.txt
+*creds*.txt
+
+# Optional offline inputs of the ML image (ml-service/docker/vendor.py; large, reproducible)
+ml-service/vendor/*
+!ml-service/vendor/README.md
+# Output of the Digital Twin script
+ml-service/src/ml/simulation_results.json
